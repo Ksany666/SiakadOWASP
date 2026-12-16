@@ -1,0 +1,30 @@
+[16-Dec-2026 12:11:56 UTC] [8192] ini_set(): session.sid_length INI setting is deprecated in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:77
+[16-Dec-2026 12:11:56 UTC] [8192] ini_set(): session.sid_bits_per_character INI setting is deprecated in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:78
+[16-Dec-2026 12:11:56 UTC] [8192] ini_set(): session.sid_length INI setting is deprecated in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:77
+[16-Dec-2026 12:11:56 UTC] [8192] ini_set(): session.sid_bits_per_character INI setting is deprecated in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:78
+[16-Dec-2026 12:11:56 UTC] PHP Fatal error:  Cannot redeclare function csrfField() (previously declared in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:265) in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\csrf.php on line 65
+[16-Dec-2026 12:11:58 UTC] [8192] ini_set(): session.sid_length INI setting is deprecated in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:77
+[16-Dec-2026 12:11:58 UTC] [8192] ini_set(): session.sid_bits_per_character INI setting is deprecated in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:78
+[16-Dec-2026 12:11:58 UTC] PHP Fatal error:  Cannot redeclare function csrfField() (previously declared in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:265) in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\csrf.php on line 65
+[16-Dec-2026 12:33:07 UTC] [8192] ini_set(): session.sid_length INI setting is deprecated in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:77
+[16-Dec-2026 12:33:07 UTC] [8192] ini_set(): session.sid_bits_per_character INI setting is deprecated in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:78
+[16-Dec-2026 12:33:07 UTC] PHP Fatal error:  Cannot redeclare function csrfField() (previously declared in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:265) in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\csrf.php on line 65
+[16-Dec-2026 12:35:19 UTC] [8192] ini_set(): session.sid_length INI setting is deprecated in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:77
+[16-Dec-2026 12:35:19 UTC] [8192] ini_set(): session.sid_bits_per_character INI setting is deprecated in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:78
+[16-Dec-2026 12:35:19 UTC] PHP Fatal error:  Cannot redeclare function csrfField() (previously declared in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:266) in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\csrf.php on line 65
+[16-Dec-2026 12:35:38 UTC] PHP Fatal error:  Cannot redeclare function csrfField() (previously declared in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\app.php:269) in C:\laragon\www\SIAKAD-OWASP\secure-app\src\config\csrf.php on line 65
+[16-Dec-2026 12:50:19 UTC] [2] include(C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin/../../components/sidebar_end.php): Failed to open stream: No such file or directory in C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin\index.php:147
+[16-Dec-2026 12:50:19 UTC] [2] include(): Failed opening 'C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin/../../components/sidebar_end.php' for inclusion (include_path='.;C:/laragon/etc/php/pear') in C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin\index.php:147
+[16-Dec-2026 12:50:24 UTC] Uncaught Exception: Call to undefined method AuditLogService::logAccessDenied() in C:\laragon\www\SIAKAD-OWASP\secure-app\public\mahasiswa\nilai.php:20
+[16-Dec-2026 12:50:24 UTC] CSRF Validation Failed: IP=::1 UA=Python-urllib/3.11 URI=/SIAKAD-OWASP/secure-app/public/admin/matakuliah.php
+[16-Dec-2026 12:50:24 UTC] [2] include(C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin/../../components/sidebar_end.php): Failed to open stream: No such file or directory in C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin\index.php:147
+[16-Dec-2026 12:50:24 UTC] [2] include(): Failed opening 'C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin/../../components/sidebar_end.php' for inclusion (include_path='.;C:/laragon/etc/php/pear') in C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin\index.php:147
+[16-Dec-2026 12:50:48 UTC] [2] include(C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin/../../components/sidebar_end.php): Failed to open stream: No such file or directory in C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin\index.php:147
+[16-Dec-2026 12:50:48 UTC] [2] include(): Failed opening 'C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin/../../components/sidebar_end.php' for inclusion (include_path='.;C:/laragon/etc/php/pear') in C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin\index.php:147
+[16-Dec-2026 12:50:54 UTC] Uncaught Exception: Call to undefined method AuditLogService::logAccessDenied() in C:\laragon\www\SIAKAD-OWASP\secure-app\public\mahasiswa\nilai.php:20
+[16-Dec-2026 12:50:54 UTC] CSRF Validation Failed: IP=::1 UA=Python-urllib/3.11 URI=/SIAKAD-OWASP/secure-app/public/admin/matakuliah.php
+[16-Dec-2026 12:50:54 UTC] [2] include(C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin/../../components/sidebar_end.php): Failed to open stream: No such file or directory in C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin\index.php:147
+[16-Dec-2026 12:50:54 UTC] [2] include(): Failed opening 'C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin/../../components/sidebar_end.php' for inclusion (include_path='.;C:/laragon/etc/php/pear') in C:\laragon\www\SIAKAD-OWASP\secure-app\public\admin\index.php:147
+[16-Dec-2026 12:52:11 UTC] Uncaught Exception: AuditLogService::log(): Argument #3 ($context) must be of type array, string given, called in C:\laragon\www\SIAKAD-OWASP\secure-app\src\services\AuditLogService.php on line 225 in C:\laragon\www\SIAKAD-OWASP\secure-app\src\services\AuditLogService.php:49
+[16-Dec-2026 12:52:11 UTC] CSRF Validation Failed: IP=::1 UA=Python-urllib/3.11 URI=/SIAKAD-OWASP/secure-app/public/admin/matakuliah.php
+[16-Dec-2026 12:52:42 UTC] CSRF Validation Failed: IP=::1 UA=Python-urllib/3.11 URI=/SIAKAD-OWASP/secure-app/public/admin/matakuliah.php
